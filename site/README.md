@@ -8,7 +8,7 @@ The demo opens **HikaShop → Products** in Joomla 6. Choose **Site** to browse 
 2. Edit [playground.json](playground.json) for the logo, colours and footer link. Edit [deploys/hikashop.json](deploys/hikashop.json) for the opening page. The [storefront settings](installer/storefront.json) control the store title and menu.
 3. Complete the domain and publishing steps below before allowing a deployment.
 
-The recipe pins [HikaShop Starter](https://www.hikashop.com/download.html) 6.8.5 by SHA-256. Its free download URL tracks new releases. Verify the new archive before updating its digest.
+The [recipe](deploys/hikashop.json) reuses the [verified HikaShop Starter 6.8.5 ZIP](https://hikashop.leading.name/assets/packages/367c56c9a58c45aeb385265a9b131e1fa946b17769be21a6e968d8b8b60fdbed.zip) from the last successful publication. The [original download](https://www.hikashop.com/component/updateme/download/level-starter/ext-zip?Itemid=99) returned different bytes. Every build checks the original SHA-256 and publishes the verified ZIP at the same path. Keep a separate copy before taking the demo offline or changing its domain.
 
 The [catalogue installer](installer/script.php) connects the products, prices and images during the build. It uses the space photographs bundled with Joomla and runs only on a fresh shop. The [shop stylesheet](installer/user.css) uses a local Cassiopeia photograph for the banner. To keep the gallery full width, the installer moves the main menu to the header and unpublishes the sidebar login form. After editing `PRINTS`, the storefront settings or the stylesheet, run `bash site/installer/build.sh` from the repository root and update the second ZIP’s URL and SHA-256 in the recipe to match your fork. Commit the ZIP with the source.
 

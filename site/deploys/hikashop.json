@@ -11,7 +11,7 @@
     "initialPath": "/administrator/index.php?option=com_hikashop&ctrl=product",
     "extensions": [
       {
-        "url": "https://www.hikashop.com/component/updateme/download/level-starter/ext-zip?Itemid=99",
+        "url": "https://hikashop.leading.name/assets/packages/367c56c9a58c45aeb385265a9b131e1fa946b17769be21a6e968d8b8b60fdbed.zip",
         "sha256": "367c56c9a58c45aeb385265a9b131e1fa946b17769be21a6e968d8b8b60fdbed"
       },
       {
