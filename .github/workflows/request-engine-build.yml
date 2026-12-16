@@ -1,0 +1,20 @@
+name: Request verified engine build
+on:
+  push:
+    branches: ['preview/verified-fork-maintenance']
+    paths: ['.github/workflows/request-engine-build.yml']
+permissions:
+  actions: write
+  contents: read
+jobs:
+  publish:
+    if: github.repository == 'leading-playground/hikashop' && github.event.before == 'c9d22668049c9b9f2253e838fa9fb21ff6e8b136' && github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - name: Request the existing Pages workflow on the synced commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(gh api repos/leading-playground/hikashop/git/ref/heads/main --jq .object.sha)" = "d9ded949ecbd28562d4e2ba7323ab96aa49ed8e5"
+          gh workflow run fork-pages.yml --repo leading-playground/hikashop --ref main
