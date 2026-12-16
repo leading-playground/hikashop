@@ -10,7 +10,7 @@ The demo opens **HikaShop → Products** in Joomla 6. Choose **Site** to browse 
 
 The recipe pins [HikaShop Starter](https://www.hikashop.com/download.html) 6.8.5 by SHA-256. Its free download URL tracks new releases. Verify the new archive before updating its digest.
 
-The [catalogue installer](installer/script.php) connects the products, prices and images during the build. It uses the space photographs bundled with Joomla and runs only on a fresh shop. After editing `PRINTS` or the storefront settings, run `bash site/installer/build.sh` from the repository root and update the second ZIP’s URL and SHA-256 in the recipe to match your fork. Commit the ZIP with the source.
+The [catalogue installer](installer/script.php) connects the products, prices and images during the build. It uses the space photographs bundled with Joomla and runs only on a fresh shop. The [shop stylesheet](installer/user.css) uses a local Cassiopeia photograph for the banner. To keep the gallery full width, the installer moves the main menu to the header and unpublishes the sidebar login form. After editing `PRINTS`, the storefront settings or the stylesheet, run `bash site/installer/build.sh` from the repository root and update the second ZIP’s URL and SHA-256 in the recipe to match your fork. Commit the ZIP with the source.
 
 Independent demo. The HikaShop icon comes from HikaShop Starter by Hikari Software (GPLv3). The animated loader comes from Joomla.
 

@@ -75,6 +75,15 @@ final class Files_OrbitPrintsInstallerScript
             $db->insertObject('#__hikashop_file', $file);
         }
 
+        // Place the two shop links in Cassiopeia’s header. Unpublish only the
+        // stock site login module, leaving the administrator login untouched.
+        $db->setQuery("UPDATE #__modules SET position = 'menu', showtitle = 0 WHERE client_id = 0 AND module = 'mod_menu' AND position = 'sidebar-right'")->execute();
+        $db->setQuery("UPDATE #__modules SET published = 0 WHERE client_id = 0 AND module = 'mod_login' AND position = 'sidebar-right'")->execute();
+
+        $css = JPATH_ROOT . '/media/templates/site/cassiopeia/css/user.css';
+        if (!is_file($css) && !copy(__DIR__ . '/user.css', $css)) {
+            throw new RuntimeException('Cannot install the Orbit Prints stylesheet.');
+        }
         $this->storefront($db);
         return true;
     }

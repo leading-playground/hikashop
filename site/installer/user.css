@@ -1,0 +1,50 @@
+/* Orbit Prints · Cassiopeia and HikaShop Starter */
+body.com_hikashop { --ink:#131f38; --paper:#f7f6f3; color:var(--ink); background:var(--paper) }
+.com_hikashop .container-header {
+  display:flex; align-items:center; flex-wrap:wrap; gap:1rem;
+  padding:clamp(2rem,3.7vw,3.5rem) max(5vw,calc((100% - 68rem)/2));
+  background:linear-gradient(96deg,#081328 6%,#0c1935dc 36%,#14254b66 70%,#081328bc),
+    url("../../../../../images/sampledata/cassiopeia/nasa4-1200.jpg") center 45% / cover;
+}
+.com_hikashop .container-header .grid-child { width:auto; margin:0; padding:0 }
+.com_hikashop .navbar-brand { margin:0; padding:0; white-space:normal }
+.com_hikashop .brand-logo { font:normal clamp(3.5rem,5.6vw,5rem)/1 Georgia,serif; letter-spacing:-.045em; text-decoration:none }
+.com_hikashop .site-description { color:#cfdeed; margin-top:1rem; font-size:1rem; letter-spacing:.035em }
+.com_hikashop .container-header .container-nav { margin-left:auto }
+.com_hikashop .container-nav .mod-menu { display:flex; flex-flow:row wrap; align-items:center; gap:1.5rem; margin:0; font-weight:500 }
+.com_hikashop .container-nav .mod-menu li { margin:0; padding:0 }
+.com_hikashop .container-nav a { color:white; text-decoration:none; padding:.75rem 0 }
+.com_hikashop .container-nav li:last-child a { display:block; padding:.75rem 1.4rem; border-radius:2rem; background:#f7ebcc; color:var(--ink) }
+.com_hikashop .container-nav a:hover { text-decoration:underline }
+.com_hikashop .container-component { max-width:71rem; margin:auto; padding:1rem 0 }
+.com_hikashop.layout-listing .mod-breadcrumbs { display:none }
+.com_hikashop .hikashop_products > .hk-row-fluid { display:flex; flex-wrap:wrap; justify-content:center }
+.com_hikashop .hikashop_products .hikashop_product { flex:1 1 16rem; max-width:100% }
+.com_hikashop .hikashop_product .hikashop_subcontainer { background:transparent !important }
+.com_hikashop .hikashop_listing_img_title {
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); justify-items:center;
+  max-width:17.5rem; margin:auto; align-items:baseline; row-gap:.55rem;
+}
+.hikashop_listing_img_title > * { grid-column:1/-1 }
+.hikashop_listing_img_title .hikashop_product_image { width:min(16.65rem,100%); order:-2; margin:0 0 1.05rem; height:auto !important }
+.hikashop_listing_img_title .hikashop_product_image_subdiv {
+  width:100% !important; padding:1.15rem; background:white;
+  border:5px solid #0a1121; box-shadow:0 12px 18px -10px #07102255,0 3px 6px #07102219;
+}
+.com_hikashop .hikashop_product_listing_image { width:100%; height:auto; display:block }
+.com_hikashop .hikashop_product_name { order:-1; font:normal 1.85rem/1.12 Georgia,serif; letter-spacing:-.03em }
+.com_hikashop .hikashop_product_name a { color:var(--ink); text-decoration:none }
+.com_hikashop .hikashop_product_name a:hover { text-decoration:underline }
+.hikashop_listing_img_title .hikashop_product_price_full { grid-column:1; color:#465673; font-size:.94rem }
+.hikashop_listing_img_title .hikashop_product_stock_count { grid-column:2; grid-row:3; color:#465673; font-size:.94rem }
+.com_hikashop .hikashop_product .hikacart { background:var(--ink); color:white; border:0; padding:.7rem 2rem; min-width:10rem; border-radius:2rem; margin:.35rem; font-size:.98rem }
+.com_hikashop .hikashop_product .hikacart:hover { background:#20567a }
+.com_hikashop .hikashop_footer { font-size:.8rem; margin-top:1rem }
+.com_hikashop .hikashop_footer a { color:#52627c }
+@media(max-width:48rem) {
+  .com_hikashop .site-description { font-size:.88rem; text-wrap:balance }
+  .com_hikashop .container-header { justify-content:center; text-align:center }
+  .com_hikashop .container-header .container-nav { margin:0 }
+  .com_hikashop .container-nav .mod-menu { justify-content:center }
+  .com_hikashop .hikashop_products .hikashop_product { flex-basis:100%; margin-bottom:1.3rem }
+}
