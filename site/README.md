@@ -8,7 +8,7 @@ The demo opens **HikaShop → Products** in Joomla 6. Choose **Site** to browse 
 2. Edit [playground.json](playground.json) for the logo, colours and footer link. Edit [deploys/hikashop.json](deploys/hikashop.json) for the opening page. The [storefront settings](installer/storefront.json) control the store title and menu.
 3. Complete the domain and publishing steps below before allowing a deployment.
 
-The [recipe](deploys/hikashop.json) reuses the [verified HikaShop Starter 6.8.5 ZIP](https://hikashop.leading.name/assets/packages/367c56c9a58c45aeb385265a9b131e1fa946b17769be21a6e968d8b8b60fdbed.zip) from the last successful publication. The [original download](https://www.hikashop.com/component/updateme/download/level-starter/ext-zip?Itemid=99) returned different bytes. Every build checks the original SHA-256 and publishes the verified ZIP at the same path. Keep a separate copy before taking the demo offline or changing its domain.
+The [recipe](deploys/hikashop.json) uses the [verified HikaShop Starter 6.8.5 ZIP](packages/367c56c9a58c45aeb385265a9b131e1fa946b17769be21a6e968d8b8b60fdbed.zip) recovered from the last successful publication. The [original download](https://www.hikashop.com/component/updateme/download/level-starter/ext-zip?Itemid=99) returned different bytes. The archived installer keeps the original SHA-256 and remains available if the demo domain changes.
 
 The [catalogue installer](installer/script.php) connects the products, prices and images during the build. It uses the space photographs bundled with Joomla and runs only on a fresh shop. The [shop stylesheet](installer/user.css) uses a local Cassiopeia photograph for the banner. To keep the gallery full width, the installer moves the main menu to the header and unpublishes the sidebar login form. After editing `PRINTS`, the storefront settings or the stylesheet, run `bash site/installer/build.sh` from the repository root and update the second ZIP’s URL and SHA-256 in the recipe to match your fork. Commit the ZIP with the source.
 
@@ -27,6 +27,14 @@ Independent demo. The HikaShop icon comes from HikaShop Starter by Hikari Softwa
 3. Use the organisation variable `PLAYGROUND_FORK_PAGES=true`. Check that the [published engine](https://playground.joomengine.org/src/site-features.mjs) includes the `immediate` and `toolbarReset` settings from [Playground #36](https://github.com/joomengine/playground/pull/36).
 4. Enable **Publish fork playground**. Choose **Run workflow** on `main` for the first deployment. Open the URL under **Settings → Pages** after both jobs pass.
 
-The four-hour check picks up a newly published Playground engine. The demo's installer versions stay pinned. To update an extension, verify the latest stable Joomla 6 package, replace the URL and SHA-256 together, and test the administrator and public pages with the compatibility plugin off. Existing local data stays in the browser until you confirm a reset.
+The four-hour publishing check picks up new Playground engines. Visitors keep their local data until they confirm a reset.
+
+## Keep this demo current
+
+[site/updates.json](updates.json) opts this demo into updates. [site/acceptance.json](acceptance.json) sets the browser checks. With `PLAYGROUND_FORK_PAGES=true`, enable **Refresh fork extensions** and **Sync fork with Playground** once those upstream workflows reach your fork.
+
+The validated baseline is in [packages/](packages/). Builds check the SHA-256 of each archived ZIP and reuse matching demo ZIPs in `site/installer/`. Refresh runs check the version in the HikaShop Starter download daily for stable updates. A temporary checkout must restore the demo, show **ORBIT-01** in Admin and **Violet Sky** on Site, then return to Admin after Reset. Only passing changes reach `main` and trigger publication. A failed candidate leaves the working version in place.
+
+With `"sync": true`, the fork checks upstream `main` every four hours and preserves `site/`. Set `PLAYGROUND_FORK_SYNC=false` to stop scheduled merges. For workflow changes, sync manually or supply the `PLAYGROUND_SYNC_TOKEN` secret with Contents and Workflows write access.
 
 [How to customise the site folder](https://github.com/joomengine/playground/blob/main/docs/fork-playground.md)

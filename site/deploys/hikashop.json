@@ -11,11 +11,11 @@
     "initialPath": "/administrator/index.php?option=com_hikashop&ctrl=product",
     "extensions": [
       {
-        "url": "https://hikashop.leading.name/assets/packages/367c56c9a58c45aeb385265a9b131e1fa946b17769be21a6e968d8b8b60fdbed.zip",
+        "url": "https://raw.githubusercontent.com/leading-playground/hikashop/136d4ce1a63922acc3b7b11ff87f483cd811cd72/site/packages/367c56c9a58c45aeb385265a9b131e1fa946b17769be21a6e968d8b8b60fdbed.zip",
         "sha256": "367c56c9a58c45aeb385265a9b131e1fa946b17769be21a6e968d8b8b60fdbed"
       },
       {
-        "url": "https://raw.githubusercontent.com/leading-playground/hikashop/main/site/installer/orbitprints-1.1.0.zip",
+        "url": "https://raw.githubusercontent.com/leading-playground/hikashop/0e750e93d038efe0978c6566a745d52e7e263d24/site/installer/orbitprints-1.1.0.zip",
         "sha256": "adf773de3751f41de0744391bfa3ca24a76b396d72dc3594de6a7fdef2f7269e"
       }
     ]
