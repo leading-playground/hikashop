@@ -1,0 +1,42 @@
+{
+  "template": {
+    "siteTitle": "Orbit Prints",
+    "siteDescription": "HikaShop Starter demo \u00b7 Space photography on matte paper"
+  },
+  "menus": [
+    {
+      "title": "Art prints",
+      "alias": "home",
+      "view": "product",
+      "layout": "listing",
+      "params": {
+        "hk_product": {
+          "selectparentlisting": "2",
+          "content_type": "product",
+          "layout_type": "div",
+          "div_item_layout_type": "img_title",
+          "columns": "3",
+          "limit": "12",
+          "image_width": "220",
+          "image_height": "220",
+          "show_price": "1",
+          "add_to_cart": "1",
+          "link_to_product_page": "1",
+          "text_center": "1",
+          "product_order": "ordering",
+          "order_dir": "ASC",
+          "filter_type": "0"
+        }
+      }
+    },
+    {
+      "title": "Shopping cart",
+      "alias": "cart",
+      "view": "cart",
+      "layout": "show",
+      "params": {
+        "cart_type": "cart"
+      }
+    }
+  ]
+}

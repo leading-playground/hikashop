@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "brand": {
+    "name": "Orbit Prints",
+    "title": "Orbit Prints (HikaShop Starter demo)",
+    "productLabel": "ORBIT PRINTS",
+    "footer": {
+      "company": "Orbit Prints",
+      "credit": "Independent HikaShop Starter demo",
+      "url": "https://github.com/leading-playground/hikashop/tree/main/site#readme"
+    },
+    "description": "Explore a three-print gallery shop in HikaShop Starter on Joomla 6.",
+    "logo": "assets/logo.png",
+    "favicon": "assets/logo.png",
+    "colors": {
+      "dark": {
+        "header-start": "#0D1A39",
+        "header-end": "#144456",
+        "focus": "#8EFBFC"
+      },
+      "light": {
+        "header-start": "#EDF0FF",
+        "header-end": "#D5F8FB",
+        "focus": "#11386F"
+      }
+    }
+  },
+  "features": {
+    "launchMedia": false,
+    "deployments": false,
+    "editor": false,
+    "database": false,
+    "settings": false,
+    "repositoryLinks": false,
+    "guides": false,
+    "backups": false,
+    "upload": false,
+    "download": false,
+    "credentials": false,
+    "share": false,
+    "mail": false,
+    "phpVersion": false,
+    "joomlaVersion": false,
+    "phpSettings": false
+  },
+  "defaults": {
+    "phpVersion": "8.4",
+    "immediate": true,
+    "toolbarReset": true
+  }
+}

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="file" method="upgrade">
+  <name>Orbit Prints demo catalogue</name>
+  <version>1.0.0</version>
+  <description>Prepare three sample prints in a fresh HikaShop Playground build.</description>
+  <scriptfile>script.php</scriptfile>
+  <fileset/>
+</extension>
